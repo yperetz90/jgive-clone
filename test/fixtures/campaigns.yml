@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  organization: one
+  title: MyString
+  story: MyText
+  slug: MyString
+  cover_image_url: MyString
+  goal_cents: 1
+  bonus_goal_cents: 1
+
+two:
+  organization: two
+  title: MyString
+  story: MyText
+  slug: MyString
+  cover_image_url: MyString
+  goal_cents: 1
+  bonus_goal_cents: 1

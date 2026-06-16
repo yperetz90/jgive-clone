@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  campaign: one
+  amount_cents: 1
+  frequency: MyString
+  display_preference: MyString
+  donor_name: MyString
+  dedication: MyText
+  status: MyString
+
+two:
+  campaign: two
+  amount_cents: 1
+  frequency: MyString
+  display_preference: MyString
+  donor_name: MyString
+  dedication: MyText
+  status: MyString
